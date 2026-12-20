@@ -1,0 +1,20 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.8",
+  "sklearn": "1.8.0",
+  "metrics_match_original_rounded": false,
+  "subjects_match_original_rounded": false,
+  "original_colab_accuracy_rounded": {
+    "Baseline": 0.1822,
+    "Logistic Regression": 0.8263,
+    "Random Forest": 0.8113
+  },
+  "packaged_accuracy_rounded": {
+    "Baseline": 0.1822,
+    "Logistic Regression": 0.8269,
+    "Random Forest": 0.811
+  },
+  "verification_note": "All analytical code cells were independently executed sequentially using the official downloaded dataset. Rounded model and participant metrics differ slightly from the original Colab execution."
+}
